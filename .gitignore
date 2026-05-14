@@ -1,25 +1,39 @@
-# Ignore uploads
+# Uploads
 uploads/
 
-# Ignore cache/logs
+# Cache & logs
 cache/
 upgrade/
-wc-logs/
-wflogs/
 litespeed/
+wcgf-logs/
+wflogs/
 
-# Ignore node/vendor
+# Dependencies
 node_modules/
 vendor/
 
-# Ignore system files
+# System
 .DS_Store
 Thumbs.db
-
-# Ignore env
 .env
 
-# Keep themes/plugins
-!themes/
-!plugins/
+# Ignore ALL plugins
+plugins/*
+
+# Keep only required plugins
+!plugins/woocommerce/
+!plugins/elementor/
+!plugins/woocommerce-payments/
+
+# Ignore ALL themes
+themes/*
+
+# Keep active/custom themes only
+!themes/nest/
+!themes/nest-child/
+
+# Keep MU plugins
 !mu-plugins/
+
+# Ignore Jetpack WAF
+jetpack-waf/
