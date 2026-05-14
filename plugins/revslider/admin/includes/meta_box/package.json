@@ -1,0 +1,12 @@
+{
+    "name": "slider-revolution-gutenberg-metabox",
+    "version": "7.0.0",
+    "description": "Slider Revoluton Meta Box",
+    "scripts": {
+        "start": "wp-scripts start",
+        "build": "wp-scripts build"
+    },
+    "devDependencies": {
+        "@wordpress/scripts": "^31.5.0"
+    }
+}

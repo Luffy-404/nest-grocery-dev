@@ -1,16 +1,25 @@
+# Ignore uploads
 uploads/
-upgrade/
-mu-plugins/
-litespeed/
-wcgf-logs/
+
+# Ignore cache/logs
 cache/
+upgrade/
+wc-logs/
+wflogs/
+litespeed/
 
-plugins/*
-themes/*
+# Ignore node/vendor
+node_modules/
+vendor/
 
-!themes/nest-child/
-!plugins/custom-plugin/
-
-*.log
+# Ignore system files
 .DS_Store
 Thumbs.db
+
+# Ignore env
+.env
+
+# Keep themes/plugins
+!themes/
+!plugins/
+!mu-plugins/
