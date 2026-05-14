@@ -1,0 +1,16 @@
+uploads/
+upgrade/
+mu-plugins/
+litespeed/
+wcgf-logs/
+cache/
+
+plugins/*
+themes/*
+
+!themes/nest-child/
+!plugins/custom-plugin/
+
+*.log
+.DS_Store
+Thumbs.db
